@@ -1,0 +1,11 @@
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/top-home-zh-phone-dark.webp"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/top-home-zh-phone-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/top-home-zh-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/top-home-zh-light.webp" width="880" alt="Walkie Wiki。安装、命令、配对和中转服务器。"></picture>
+
+[English](Home) · **简体中文**
+
+Walkie 让你用手腕上的 M5StickS3 和电脑上的 Claude Code 说话。按住正面键说话，请求会在真正的 Claude Code 会话里运行，手表念回一两句回答。Claude 每次要用工具，都要等你按正面键同意或按侧面键拒绝，完整的回答留在电脑上看。
+
+## 几页内容（英文）
+
+<a href="Setting-up"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-setup-zh-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-setup-zh-light.webp" width="430" alt="安装：需要准备什么，代码放在哪里。"></picture></a> <a href="Commands"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-commands-zh-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-commands-zh-light.webp" width="430" alt="命令：刷写、启动、桥接程序和开发命令。"></picture></a> <a href="Pairing"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-pairing-zh-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-pairing-zh-light.webp" width="430" alt="配对：加密连接、配对和 ADPCM。"></picture></a> <a href="Away-from-the-cable"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-relay-zh-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-relay-zh-light.webp" width="430" alt="离开数据线：Fly.io 上的中转服务器、Wi-Fi 和检查。"></picture></a>
+
+源代码、设计文档和实施计划（`docs/superpowers/`）都在[代码仓库](https://github.com/LewisSwan24/walkie)里。

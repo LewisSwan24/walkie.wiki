@@ -1,2 +1,11 @@
-Welcome to the walkie wiki!
-Walkie
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/top-home-phone-dark.webp"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/top-home-phone-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/top-home-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/top-home-light.webp" width="880" alt="Walkie Wiki. Setting it up, the commands, pairing and the relay."></picture>
+
+**English** · [简体中文](Home-zh)
+
+Walkie lets you talk to Claude Code on the PC through an M5StickS3 on your wrist. Hold the front key and speak; the request runs in a real Claude Code session, a sentence or two is spoken back, and every tool Claude wants to use waits for the front key (allow) or the side key (deny). The full answer stays readable on the PC.
+
+## Pages
+
+<a href="Setting-up"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-setup-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-setup-light.webp" width="430" alt="Setting it up: What you need, and where everything is."></picture></a> <a href="Commands"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-commands-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-commands-light.webp" width="430" alt="Commands: Flashing, booting, the bridge and the developer commands."></picture></a> <a href="Pairing"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-pairing-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-pairing-light.webp" width="430" alt="Pairing: The sealed link, pairing and ADPCM."></picture></a> <a href="Away-from-the-cable"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-relay-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/walkie/images/card-relay-light.webp" width="430" alt="Away from the cable: The relay on Fly.io, Wi-Fi, and the checks."></picture></a>
+
+The source, and the design and plans in `docs/superpowers/`, are in the [repository](https://github.com/LewisSwan24/walkie).
